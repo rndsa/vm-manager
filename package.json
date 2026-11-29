@@ -1,0 +1,23 @@
+{
+  "name": "vm-manager",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.test.js",
+    "test:ui": "node test/ui-session-expiry.js"
+  },
+  "keywords": ["vm-manager", "microvm", "cloud", "sqlite", "express"],
+  "author": "ren",
+  "license": "MIT",
+  "description": "Self-hosted multi-provider cloud VM & microVM control plane",
+  "dependencies": {
+    "@boxd-sh/sdk": "^0.3.0",
+    "better-sqlite3": "^12.11.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "ssh2": "^1.17.0",
+    "ws": "^8.22.2"
+  }
+}
